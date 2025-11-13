@@ -1,0 +1,21 @@
+<|meta|>
+Intent: OrderTracking
+Trusted: true
+<|end|>
+
+<|tool|>
+lookup_order(order_id="{{ order_id }}")
+<|end|>
+
+<|user|>
+{{ message }}
+{% if order_info %}
+Order Context:
+- Order ID: {{ order_info["order_id"] }}
+- Status: {{ order_info["status"] }}
+- Expected Delivery: {{ order_info["delivery_date"] }}
+- Items: {{ order_info["items"] | join(", ") }}
+{% else %}
+(Order not found locally. Ask for confirmation or more details.)
+{% endif %}
+<|end|>

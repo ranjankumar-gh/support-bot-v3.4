@@ -1,0 +1,8 @@
+<|meta|>
+Intent: General
+Trusted: false
+<|end|>
+
+<|user|>
+{{ message }}
+<|end|>

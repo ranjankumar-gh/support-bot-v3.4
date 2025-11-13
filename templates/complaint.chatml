@@ -1,0 +1,9 @@
+<|meta|>
+Intent: Complaint
+Trusted: false
+<|end|>
+
+<|user|>
+{{ message }}
+Please collect: order id (if any), issue details, desired resolution, and contact info.
+<|end|>

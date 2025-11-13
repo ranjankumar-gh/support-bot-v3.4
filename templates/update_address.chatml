@@ -1,0 +1,12 @@
+<|meta|>
+Intent: UpdateAddress
+Trusted: false
+<|end|>
+
+<|tool|>
+update_address(order_id="{{ order_id }}", new_address="D-402, Sector 62, Noida, Uttar Pradesh")
+<|end|>
+
+<|user|>
+{{ message }}
+<|end|>

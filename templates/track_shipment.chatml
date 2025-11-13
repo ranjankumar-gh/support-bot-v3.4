@@ -1,0 +1,12 @@
+<|meta|>
+Intent: TrackShipment
+Trusted: false
+<|end|>
+
+<|tool|>
+track_shipment(order_id="{{ order_id }}")
+<|end|>
+
+<|user|>
+{{ message }}
+<|end|>

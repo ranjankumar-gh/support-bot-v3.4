@@ -1,0 +1,12 @@
+<|meta|>
+Intent: RefundStatus
+Trusted: false
+<|end|>
+
+<|tool|>
+check_refund(order_id="{{ order_id }}")
+<|end|>
+
+<|user|>
+{{ message }}
+<|end|>

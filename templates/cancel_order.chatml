@@ -1,0 +1,13 @@
+<|meta|>
+Intent: CancelOrder
+Trusted: false
+<|end|>
+
+<|tool|>
+cancel_order(order_id="{{ order_id }}")
+<|end|>
+
+<|user|>
+{{ message }}
+Please confirm you want to cancel this order.
+<|end|>

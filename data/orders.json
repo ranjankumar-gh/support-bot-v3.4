@@ -1,0 +1,41 @@
+[
+  {
+    "order_id": "145",
+    "status": "Shipped",
+    "delivery_date": "2025-11-10",
+    "items": [
+      "USB-C Hub",
+      "Wireless Mouse"
+    ],
+    "address": "12 Elm St"
+  },
+  {
+    "order_id": "210",
+    "status": "Processing",
+    "delivery_date": "2025-11-12",
+    "items": [
+      "Mechanical Keyboard"
+    ],
+    "address": "5 Oak Ave"
+  },
+  {
+    "order_id": "312",
+    "status": "Delivered",
+    "delivery_date": "2025-11-05",
+    "items": [
+      "Laptop Stand",
+      "HDMI Cable"
+    ],
+    "address": "9 Pine Rd",
+    "refund_issued": false
+  },
+  {
+    "order_id": "450",
+    "status": "Pending",
+    "delivery_date": "2025-11-18",
+    "items": [
+      "Webcam FullHD"
+    ],
+    "address": "14 Cedar Blvd"
+  }
+]

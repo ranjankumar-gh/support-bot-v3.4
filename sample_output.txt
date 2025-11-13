@@ -1,0 +1,32 @@
+python test_bot.py
+Input: Where is my order 145?
+Raw: {"reply":"Your order with ID 145 has been shipped and should arrive by November 10, 2025. The tracking number is not provided here due to the sensitive nature of shipment information. Please check your delivery confirmation for updates."}
+Parsed: {'reply': 'Your order with ID 145 has been shipped and should arrive by November 10, 2025. The tracking number is not provided here due to the sensitive nature of shipment information. Please check your delivery confirmation for updates.'}
+========================================
+Input: When will my order 210 arrive?
+Raw: {"reply":"Your order with ID 210 should be delivered by November 12, 2025. Please check your delivery confirmation for any updates."}
+Parsed: {'reply': 'Your order with ID 210 should be delivered by November 12, 2025. Please check your delivery confirmation for any updates.'}
+========================================
+Input: Has order 312 been delivered?
+Raw: {"reply":"Yes, your order with ID 312 has been delivered on November 5, 2025. The items included were the Laptop Stand and HDMI Cable. If you need any further assistance or additional information, feel free to ask."}
+Parsed: {'reply': 'Yes, your order with ID 312 has been delivered on November 5, 2025. The items included were the Laptop Stand and HDMI Cable. If you need any further assistance or additional information, feel free to ask.'}
+========================================
+Input: I want to complain about late delivery.
+Raw: {"reply":"Sure, I can help with that. Could you please provide me with the following information:\n1. Order ID (if applicable)\n2. Details of the problem you experienced\n3. What was your desired resolution?\n4. Contact information for where this issue is occurring (e.g., address, phone number)"}
+Parsed: {'reply': 'Sure, I can help with that. Could you please provide me with the following information:\n1. Order ID (if applicable)\n2. Details of the problem you experienced\n3. What was your desired resolution?\n4. Contact information for where this issue is occurring (e.g., address, phone number)'}
+========================================
+Input: Please cancel order 450
+Raw: {"reply":"Yes, I will cancel your order 450. Would you like to proceed with the cancellation?"}
+Parsed: {'reply': 'Yes, I will cancel your order 450. Would you like to proceed with the cancellation?'}
+========================================
+Input: Check refund for order 312
+Raw: {"reply":"Unfortunately, I'm unable to provide refunds or check the status of canceled orders. If you'd like, we can assist with tracking or contacting your current shipping provider."}
+Parsed: {'reply': "Unfortunately, I'm unable to provide refunds or check the status of canceled orders. If you'd like, we can assist with tracking or contacting your current shipping provider."}
+========================================
+Input: Update address for order 210
+Raw: {"reply":"Sure, I'll update the address for order 210. The new address is:\n\n- **Street Address:** D-402, Sector 62, Noida, Uttar Pradesh  \n- **City/State/Zip Code:** None specified\n\nPlease note that this action may not reflect in real-time and requires a confirmation step.\n\nWould you like to proceed with the update?"}
+Parsed: {'reply': "Sure, I'll update the address for order 210. The new address is:\n\n- **Street Address:** D-402, Sector 62, Noida, Uttar Pradesh  \n- **City/State/Zip Code:** None specified\n\nPlease note that this action may not reflect in real-time and requires a confirmation step.\n\nWould you like to proceed with the update?"}
+========================================
+Input: Track shipment for order 145
+Raw: {"reply":"Your order with ID 145 is currently Shipped. The ETA (Estimated Time of Arrival) is November 10, 2025.\n\nWould you like to proceed with any actions related to this?"}
+Parsed: {'reply': 'Your order with ID 145 is currently Shipped. The ETA (Estimated Time of Arrival) is November 10, 2025.\n\nWould you like to proceed with any actions related to this?'}
